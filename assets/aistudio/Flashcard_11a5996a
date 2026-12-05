@@ -1,0 +1,387 @@
+KANJI,KANA,ARTI,Contoh Kalimat Japan,Arti Kalimat Indonesia,KATEGORI
+私,わたし,watashi / saya,,,JLPT N5
+あなた,あなた,anata / kamu,,,JLPT N5
+人,ひと,hito / orang,,,JLPT N5
+男,おとこ,otoko / laki-laki,,,JLPT N5
+女,おんな,onna / perempuan,,,JLPT N5
+子供,こども,kodomo / anak,,,JLPT N5
+先生,せんせい,sensei / guru,,,JLPT N5
+学生,がくせい,gakusei / siswa,,,JLPT N5
+友達,ともだち,tomodachi / teman,,,JLPT N5
+行く,いく,iku / pergi,,,JLPT N5
+来る,くる,kuru / datang,,,JLPT N5
+帰る,かえる,kaeru / pulang,,,JLPT N5
+食べる,たべる,taberu / makan,,,JLPT N5
+飲む,のむ,nomu / minum,,,JLPT N5
+見る,みる,miru / melihat,,,JLPT N5
+聞く,きく,kiku / mendengar,,,JLPT N5
+話す,はなす,hanasu / berbicara,,,JLPT N5
+する,する,suru / melakukan,,,JLPT N5
+大きい,おおきい,ookii / besar,,,JLPT N5
+小さい,ちいさい,chiisai / kecil,,,JLPT N5
+新しい,あたらしい,atarashii / baru,,,JLPT N5
+古い,ふるい,furui / lama,,,JLPT N5
+良い,いい,ii / baik,,,JLPT N5
+悪い,わるい,warui / buruk,,,JLPT N5
+今日,きょう,kyou / hari ini,,,JLPT N5
+明日,あした,ashita / besok,,,JLPT N5
+昨日,きのう,kinou / kemarin,,,JLPT N5
+朝,あさ,asa / pagi,,,JLPT N5
+昼,ひる,hiru / siang,,,JLPT N5
+夜,よる,yoru / malam,,,JLPT N5
+今,いま,ima / sekarang,,,JLPT N5
+時間,じかん,jikan / waktu,,,JLPT N5
+学校,がっこう,gakkou / sekolah,,,JLPT N5
+会社,かいしゃ,kaisha / perusahaan,,,JLPT N5
+家,いえ,ie / rumah,,,JLPT N5
+部屋,へや,heya / kamar,,,JLPT N5
+日本,にほん,Nihon / Jepang,,,JLPT N5
+勉強,べんきょう,benkyou / belajar,,,JLPT N5
+仕事,しごと,shigoto / pekerjaan,,,JLPT N5
+休む,やすむ,yasumu / istirahat,,,JLPT N5
+働く,はたらく,hataraku / bekerja,,,JLPT N5
+多い,おおい,ooi / banyak,,,JLPT N5
+少ない,すくない,sukunai / sedikit,,,JLPT N5
+早い,はやい,hayai / cepat / awal,,,JLPT N5
+遅い,おそい,osoi / lambat,,,JLPT N5
+一,いち,ichi / satu,,,JLPT N5
+二,に,ni / dua,,,JLPT N5
+三,さん,san / tiga,,,JLPT N5
+四,よん,yon / empat,,,JLPT N5
+五,ご,go / lima,,,JLPT N5
+六,ろく,roku / enam,,,JLPT N5
+七,なな,nana / tujuh,,,JLPT N5
+八,はち,hachi / delapan,,,JLPT N5
+九,きゅう,kyuu / sembilan,,,JLPT N5
+十,じゅう,juu / sepuluh,,,JLPT N5
+駅,えき,eki / stasiun,,,JLPT N5
+店,みせ,mise / toko,,,JLPT N5
+道,みち,michi / jalan,,,JLPT N5
+町,まち,machi / kota,,,JLPT N5
+国,くに,kuni / negara,,,JLPT N5
+山,やま,yama / gunung,,,JLPT N5
+川,かわ,kawa / sungai,,,JLPT N5
+海,うみ,umi / laut,,,JLPT N5
+空,そら,sora / langit,,,JLPT N5
+車,くるま,kuruma / mobil,,,JLPT N5
+自転車,じてんしゃ,jitensha / sepeda,,,JLPT N5
+電車,でんしゃ,densha / kereta,,,JLPT N5
+バス,バス,basu / bus,,,JLPT N5
+飛行機,ひこうき,hikouki / pesawat,,,JLPT N5
+ご飯,ごはん,gohan / nasi,,,JLPT N5
+水,みず,mizu / air,,,JLPT N5
+お茶,おちゃ,ocha / teh,,,JLPT N5
+肉,にく,niku / daging,,,JLPT N5
+魚,さかな,sakana / ikan,,,JLPT N5
+野菜,やさい,yasai / sayur,,,JLPT N5
+果物,くだもの,kudamono / buah,,,JLPT N5
+雨,あめ,ame / hujan,,,JLPT N5
+雪,ゆき,yuki / salju,,,JLPT N5
+天気,てんき,tenki / cuaca,,,JLPT N5
+とても,とても,totemo / sangat,,,JLPT N5
+少し,すこし,sukoshi / sedikit,,,JLPT N5
+よく,よく,yoku / sering / dengan baik,,,JLPT N5
+もう,もう,mou / sudah,,,JLPT N5
+まだ,まだ,mada / belum,,,JLPT N5
+すぐ,すぐ,sugu / segera,,,JLPT N5
+一緒に,いっしょに,issho ni / bersama,,,JLPT N5
+はい,はい,hai / ya,,,JLPT N5
+いいえ,いいえ,iie / tidak,,,JLPT N5
+ありがとう,ありがとう,arigatou / terima kasih,,,JLPT N5
+すみません,すみません,sumimasen / permisi / maaf,,,JLPT N5
+お願いします,おねがいします,onegaishimasu / tolong,,,JLPT N5
+好き,すき,suki / suka,,,JLPT N5
+嫌い,きらい,kirai / tidak suka,,,JLPT N5
+上手,じょうず,jouzu / mahir,,,JLPT N5
+下手,へた,heta / tidak mahir,,,JLPT N5
+大丈夫,だいじょうぶ,daijoubu / tidak apa-apa,,,JLPT N5
+でも,でも,demo / tetapi,,,JLPT N5
+そして,そして,soshite / dan / lalu,,,JLPT N5
+から,から,kara / karena,,,JLPT N5
+まで,まで,made / sampai,,,JLPT N5
+だけ,だけ,dake / hanya,,,JLPT N5
+,,,,,
+経験,けいけん,keiken / pengalaman,,,JLPT N4
+必要,ひつよう,hitsuyou / perlu,,,JLPT N4
+予定,よてい,yotei / rencana,,,JLPT N4
+理由,りゆう,riyuu / alasan,,,JLPT N4
+問題,もんだい,mondai / masalah,,,JLPT N4
+方法,ほうほう,houhou / cara / metode,,,JLPT N4
+結果,けっか,kekka / hasil,,,JLPT N4
+安全,あんぜん,anzen / aman,,,JLPT N4
+習慣,しゅうかん,shuukan / kebiasaan,,,JLPT N4
+気持ち,きもち,kimochi / perasaan,,,JLPT N4
+始める,はじめる,hajimeru / memulai,,,JLPT N4
+終わる,おわる,owaru / selesai,,,JLPT N4
+続ける,つづける,tsuzukeru / melanjutkan,,,JLPT N4
+決める,きめる,kimeru / memutuskan,,,JLPT N4
+考える,かんがえる,kangaeru / berpikir,,,JLPT N4
+調べる,しらべる,shiraberu / mencari / meneliti,,,JLPT N4
+覚える,おぼえる,oboe,,,JLPT N4
+会話,かいわ,kaiwa / percakapan,,,JLPT N4
+連絡,れんらく,renraku / menghubungi,,,JLPT N4
+約束,やくそく,yakusoku / janji,,,JLPT N4
+説明,せつめい,setsumei / penjelasan,,,JLPT N4
+準備,じゅんび,junbi / persiapan,,,JLPT N4
+練習,れんしゅう,renshuu / latihan,,,JLPT N4
+注意,ちゅうい,chuui / perhatian / waspada,,,JLPT N4
+心配,しんぱい,shinpai / kekhawatiran,,,JLPT N4
+送る,おくる,okuru / mengirim,,,JLPT N4
+迎える,むかえる,mukaeru / menjemput,,,JLPT N4
+運ぶ,はこぶ,hakobu / mengangkut,,,JLPT N4
+渡す,わたす,watasu / menyerahkan,,,JLPT N4
+受け取る,うけとる,uketoru / menerima,,,JLPT N4
+戻る,もどる,modoru / kembali,,,JLPT N4
+進む,すすむ,susumu / maju,,,JLPT N4
+止まる,とまる,tomaru / berhenti,,,JLPT N4
+正しい,ただしい,tadashii / benar,,,JLPT N4
+難しい,むずかしい,muzukashii / sulit,,,JLPT N4
+簡単,かんたん,kantan / mudah,,,JLPT N4
+危険,きけん,kiken / berbahaya,,,JLPT N4
+不便,ふべん,fuben / tidak praktis,,,JLPT N4
+同じ,おなじ,onaji / sama,,,JLPT N4
+急に,きゅうに,kyuu ni / tiba-tiba,,,JLPT N4
+ゆっくり,ゆっくり,yukkuri / perlahan,,,JLPT N4
+やっと,やっと,yatto / akhirnya,,,JLPT N4
+すでに,すでに,sudeni / sudah,,,JLPT N4
+場所,ばしょ,basho / tempat,,,JLPT N4
+目的,もくてき,mokuteki / tujuan,,,JLPT N4
+原因,げんいん,genin / penyebab,,,JLPT N4
+場合,ばあい,baai / situasi / kasus,,,JLPT N4
+習慣,しゅうかん,shuukan / kebiasaan,,,JLPT N4
+眠い,ねむい,nemui / mengantuk,,,JLPT N4
+忙しい,いそがしい,isogashii / sibuk,,,JLPT N4
+嬉しい,うれしい,ureshii / senang,,,JLPT N4
+悲しい,かなしい,kanashii / sedih,,,JLPT N4
+怖い,こわい,kowai / menakutkan,,,JLPT N4
+恥ずかしい,はずかしい,hazukashii / malu,,,JLPT N4
+間に合う,まにあう,maniauu / tepat waktu,,,JLPT N4
+気をつける,きをつける,ki o tsukeru / berhati-hati,,,JLPT N4
+間違える,まちがえる,machigaeru / salah,,,JLPT N4
+直す,なおす,naosu / memperbaiki,,,JLPT N4
+変える,かえる,kaeru / mengubah,,,JLPT N4
+たぶん,たぶん,tabun / mungkin,,,JLPT N4
+やはり,やはり,yahari / ternyata,,,JLPT N4
+特に,とくに,tokuni / terutama,,,JLPT N4
+,,,,,
+影響,えいきょう,eikyou / pengaruh,,,JLPT N3
+状況,じょうきょう,joukyou / situasi,,,JLPT N3
+関係,かんけい,kankei / hubungan,,,JLPT N3
+情報,じょうほう,jouhou / informasi,,,JLPT N3
+意見,いけん,iken / pendapat,,,JLPT N3
+理由,りゆう,riyuu / alasan,,,JLPT N3
+経験,けいけん,keiken / pengalaman,,,JLPT N3
+機会,きかい,kikai / kesempatan,,,JLPT N3
+状態,じょうたい,joutai / kondisi,,,JLPT N3
+認める,みとめる,mitomeru / mengakui,,,JLPT N3
+感じる,かんじる,kanjiru / merasakan,,,JLPT N3
+避ける,さける,sakeru / menghindari,,,JLPT N3
+支える,ささえる,sasaeru / mendukung,,,JLPT N3
+比べる,くらべる,kuraberu / membandingkan,,,JLPT N3
+増える,ふえる,fueru / bertambah,,,JLPT N3
+減る,へる,heru / berkurang,,,JLPT N3
+続く,つづく,tsuzuku / berlanjut,,,JLPT N3
+変わる,かわる,kawaru / berubah,,,JLPT N3
+厳しい,きびしい,kibishii / keras,,,JLPT N3
+柔らかい,やわらかい,yawarakai / lembut,,,JLPT N3
+詳しい,くわしい,kuwashii / detail / paham,,,JLPT N3
+無理,むり,muri / tidak mungkin,,,JLPT N3
+適切,てきせつ,tekisetsu / tepat,,,JLPT N3
+さらに,さらに,sarani / lebih lanjut,,,JLPT N3
+一方,いっぽう,ippou / di sisi lain,,,JLPT N3
+そのため,そのため,sonotame / oleh karena itu,,,JLPT N3
+対策,たいさく,taisaku / langkah penanggulangan,,,JLPT N3
+課題,かだい,kadai / tugas / masalah,,,JLPT N3
+立場,たちば,tachiba / posisi / sudut pandang,,,JLPT N3
+責任,せきにん,sekinin / tanggung jawab,,,JLPT N3
+判断,はんだん,handan / keputusan,,,JLPT N3
+条件,じょうけん,jouken / syarat,,,JLPT N3
+目的,もくてき,mokuteki / tujuan,,,JLPT N3
+成功,せいこう,seikou / keberhasilan,,,JLPT N3
+失敗,しっぱい,shippai / kegagalan,,,JLPT N3
+努力,どりょく,doryoku / usaha,,,JLPT N3
+成果,せいか,seika / hasil,,,JLPT N3
+改善,かいぜん,kaizen / perbaikan,,,JLPT N3
+勧める,すすめる,susumeru / menganjurkan,,,JLPT N3
+断る,ことわる,kotowaru / menolak,,,JLPT N3
+引き受ける,ひきうける,hikiukeru / menerima tanggung jawab,,,JLPT N3
+見つかる,みつかる,mitsukaru / ditemukan,,,JLPT N3
+見つける,みつける,mitsukeru / menemukan,,,JLPT N3
+気づく,きづく,kizuku / menyadari,,,JLPT N3
+守る,まもる,mamoru / menaati / menjaga,,,JLPT N3
+苦しい,くるしい,kurushii / sulit / menyakitkan,,,JLPT N3
+激しい,はげしい,hageshii / keras,,,JLPT N3
+不安,ふあん,fuan / tidak tenang,,,JLPT N3
+明確,めいかく,meikaku / jelas,,,JLPT N3
+突然,とつぜん,totsuzen / tiba-tiba,,,JLPT N3
+必死,ひっし,hisshi / sungguh-sungguh,,,JLPT N3
+影響,えいきょう,eikyou / dampak,,,JLPT N3
+傾向,けいこう,keikou / kecenderungan,,,JLPT N3
+原因,げんいん,genin / penyebab,,,JLPT N3
+結果,けっか,kekka / hasil,,,JLPT N3
+目的,もくてき,mokuteki / tujuan,,,JLPT N3
+条件,じょうけん,jouken / syarat,,,JLPT N3
+対応,たいおう,taiou / penanganan,,,JLPT N3
+管理,かんり,kanri / pengelolaan,,,JLPT N3
+維持,いじ,iji / mempertahankan,,,JLPT N3
+拡大,かくだい,kakudai / perluasan,,,JLPT N3
+縮小,しゅくしょう,shukushou / penyempitan,,,JLPT N3
+確か,たしか,tashika / pasti / sepertinya,,,JLPT N3
+おそらく,お,soraku / kemungkinan besar,,,JLPT N3
+決して,けっして,kesshite / tidak pernah,,,JLPT N3
+一応,いちおう,ichiou / untuk sementara,,,JLPT N3
+,,,,,
+現象,げんしょう,genshou / fenomena,,,JLPT N2
+傾向,けいこう,keikou / kecenderungan,,,JLPT N2
+影響,えいきょう,eikyou / pengaruh,,,JLPT N2
+要因,よういん,youin / faktor penyebab,,,JLPT N2
+背景,はいけい,haikei / latar belakang,,,JLPT N2
+課題,かだい,kadai / tantangan / masalah,,,JLPT N2
+対策,たいさく,taisaku / langkah penanggulangan,,,JLPT N2
+効果,こうか,kouka / efek / hasil,,,JLPT N2
+把握,はあく,haaku / memahami secara menyeluruh,,,JLPT N2
+検討,けんとう,kentou / mempertimbangkan,,,JLPT N2
+実施,じっし,jisshi / pelaksanaan,,,JLPT N2
+対応,たいおう,taiou / penanganan,,,JLPT N2
+管理,かんり,kanri / pengelolaan,,,JLPT N2
+維持,いじ,iji / mempertahankan,,,JLPT N2
+改善,かいぜん,kaizen / perbaikan,,,JLPT N2
+著しい,いちじるしい,ichijirushii / signifikan,,,JLPT N2
+明確,めいかく,meikaku / jelas,,,JLPT N2
+適切,てきせつ,tekisetsu / tepat,,,JLPT N2
+困難,こんなん,konnan / sulit,,,JLPT N2
+重要,じゅうよう,juuyou / penting,,,JLPT N2
+徐々に,じょじょに,jojo ni / perlahan-lahan,,,JLPT N2
+一方で,いっぽうで,ippou de / di sisi lain,,,JLPT N2
+方針,ほうしん,houshin / kebijakan / arah,,,JLPT N2
+制度,せいど,seido / sistem,,,JLPT N2
+施策,しさく,shisaku / kebijakan / langkah strategis,,,JLPT N2
+判断,はんだん,handan / penilaian / keputusan,,,JLPT N2
+決断,けつだん,ketsudan / keputusan tegas,,,JLPT N2
+責任,せきにん,sekinin / tanggung jawab,,,JLPT N2
+立場,たちば,tachiba / posisi / sudut pandang,,,JLPT N2
+結果,けっか,kekka / hasil,,,JLPT N2
+成果,せいか,seika / pencapaian,,,JLPT N2
+影響力,えいきょうりょく,eikyouryoku / daya pengaruh,,,JLPT N2
+被害,ひがい,higai / kerugian / korban,,,JLPT N2
+損失,そんしつ,sonshitsu / kerugian,,,JLPT N2
+導入,どうにゅう,dounyuu / penerapan,,,JLPT N2
+拡大,かくだい,kakudai / perluasan,,,JLPT N2
+縮小,しゅくしょう,shukushou / penyusutan,,,JLPT N2
+調整,ちょうせい,chousei / penyesuaian,,,JLPT N2
+統一,とういつ,touitsu / penyatuan,,,JLPT N2
+深刻,しんこく,shinkoku / serius,,,JLPT N2
+慎重,しんちょう,shinchou / hati-hati,,,JLPT N2
+柔軟,じゅうなん,juunan / fleksibel,,,JLPT N2
+安定,あんてい,antei / stabil,,,JLPT N2
+あらかじめ,あらかじめ,arakajime / sebelumnya,,,JLPT N2
+したがって,したがって,shitagatte / oleh karena itu,,,JLPT N2
+達成,たっせい,tassei / pencapaian,,,JLPT N2
+遂行,すいこう,suikou / pelaksanaan,,,JLPT N2
+維持,いじ,iji / mempertahankan,,,JLPT N2
+促進,そくしん,sokushin / mendorong / mempercepat,,,JLPT N2
+抑制,よくせい,yokusei / pengendalian,,,JLPT N2
+防止,ぼうし,boushi / pencegahan,,,JLPT N2
+回避,かいひ,kaihi / menghindari,,,JLPT N2
+認識,にんしき,ninshiki / kesadaran / pengenalan,,,JLPT N2
+評価,ひょうか,hyouka / penilaian,,,JLPT N2
+分析,ぶんせき,bunseki / analisis,,,JLPT N2
+予測,よそく,yosoku / prediksi,,,JLPT N2
+把握,はあく,haaku / memahami secara menyeluruh,,,JLPT N2
+適応,てきおう,tekiou / penyesuaian,,,JLPT N2
+連携,れんけい,renkei / kerja sama,,,JLPT N2
+依存,いぞん,izon / ketergantungan,,,JLPT N2
+分担,ぶんたん,buntan / pembagian tugas,,,JLPT N2
+確実,かくじつ,kakujitsu / pasti,,,JLPT N2
+過剰,かじょう,kajou / berlebihan,,,JLPT N2
+不十分,ふじゅうぶん,fujuubun / tidak cukup,,,JLPT N2
+迅速,じんそく,jinsoku / cepat,,,JLPT N2
+あくまで,あくまで,akumade / sampai batas tertentu,,,JLPT N2
+相変わらず,あいかわらず,aikawarazu / tetap seperti biasa,,,JLPT N2
+,,,,,
+概念,がいねん,gainen / konsep,,,JLPT N1
+本質,ほんしつ,honshitsu / hakikat,,,JLPT N1
+見解,けんかい,kenkai / pandangan / opini,,,JLPT N1
+枠組み,わくぐみ,wakugumi / kerangka,,,JLPT N1
+動向,どうこう,doukou / tren / arah perkembangan,,,JLPT N1
+背景,はいけい,haikei / latar belakang,,,JLPT N1
+要因,よういん,youin / faktor penyebab,,,JLPT N1
+側面,そくめん,sokumen / sisi / aspek,,,JLPT N1
+施策,しさく,shisaku / kebijakan / langkah strategis,,,JLPT N1
+方針,ほうしん,houshin / arah kebijakan,,,JLPT N1
+制度,せいど,seido / sistem,,,JLPT N1
+課程,かてい,katei / proses,,,JLPT N1
+分野,ぶんや,bunya / bidang,,,JLPT N1
+領域,りょういき,ryouiki / ranah / area,,,JLPT N1
+遂行,すいこう,suikou / pelaksanaan,,,JLPT N1
+是正,ぜせい,zesei / perbaikan / koreksi,,,JLPT N1
+抑制,よくせい,yokusei / pengendalian,,,JLPT N1
+促進,そくしん,sokushin / mendorong / mempercepat,,,JLPT N1
+統合,とうごう,tougou / integrasi,,,JLPT N1
+転換,てんかん,tenkan / perubahan arah,,,JLPT N1
+著しい,いちじるしい,ichijirushii / sangat mencolok,,,JLPT N1
+緻密,ちみつ,chimitsu / rinci / detail,,,JLPT N1
+巧妙,こうみょう,koumyou / cerdik,,,JLPT N1
+厳格,げんかく,genkaku / ketat,,,JLPT N1
+曖昧,あいまい,aimai / samar,,,JLPT N1
+概して,がいして,gaishite / secara umum,,,JLPT N1
+ひいては,ひいては,hitewa / pada akhirnya,,,JLPT N1
+施行,しこう,shikou / pelaksanaan (hukum/aturan),,,JLPT N1
+是認,しにん,shinin / pengakuan / pembenaran,,,JLPT N1
+黙認,もくにん,mokunin / pembiaran,,,JLPT N1
+排除,はいじょ,haijo / penghapusan,,,JLPT N1
+介入,かいにゅう,kainyuu / campur tangan,,,JLPT N1
+補償,ほしょう,hoshou / kompensasi,,,JLPT N1
+紛争,ふんそう,funsou / konflik,,,JLPT N1
+対処,たいしょ,taisho / penanganan,,,JLPT N1
+逸脱,いつだつ,itsudatsu / penyimpangan,,,JLPT N1
+妥協,だきょう,dakyou / kompromi,,,JLPT N1
+譲歩,じょうほ,jouho / konsesi / mengalah,,,JLPT N1
+打撃,だげき,dageki / pukulan / dampak besar,,,JLPT N1
+弊害,へいがい,heigai / dampak buruk,,,JLPT N1
+懸念,けねん,kenen / kekhawatiran,,,JLPT N1
+卓越,たくえつ,takuetsu / keunggulan,,,JLPT N1
+堅実,けんじつ,kenjitsu / stabil / dapat diandalkan,,,JLPT N1
+過剰,かじょう,kajou / berlebihan,,,JLPT N1
+脆弱,ぜいじゃく,zeijaku / rapuh,,,JLPT N1
+慎重,しんちょう,shinchou / berhati-hati,,,JLPT N1
+もっぱら,もっぱら,moppara / terutama,,,JLPT N1
+かねない,かねない,kanenai / bisa saja (hasil negatif),,,JLPT N1
+措置,そち,sochi / tindakan / langkah,,,JLPT N1
+打診,だしん,dashin / pendekatan awal,,,JLPT N1
+収束,しゅうそく,shuusoku / mereda / berakhir,,,JLPT N1
+発足,ほっそく,hossoku / peluncuran / pendirian,,,JLPT N1
+履行,りこう,rikou / pelaksanaan kewajiban,,,JLPT N1
+派生,はせい,hasei / perkembangan / turunan,,,JLPT N1
+錯覚,さっかく,sakkaku / kesalahpahaman / ilusi,,,JLPT N1
+執着,しゅうちゃく,shuuchaku / keterikatan berlebihan,,,JLPT N1
+波及,はきゅう,hakyuu / menyebar / meluas,,,JLPT N1
+顕在,けんざい,kenzai / muncul ke permukaan,,,JLPT N1
+潜在,せんざい,senzai / laten / tersembunyi,,,JLPT N1
+巧み,たくみ,takumi / terampil,,,JLPT N1
+顕著,けんちょ,kencho / menonjol,,,JLPT N1
+過密,かみつ,kamitsu / terlalu padat,,,JLPT N1
+簡潔,かんけつ,kanketsu / ringkas dan jelas,,,JLPT N1
+微妙,びみょう,bimyou / rumit / halus,,,JLPT N1
+おおむね,おおむね,oomune / secara umum,,,JLPT N1
+ひとまず,ひとまず,hitomazu / untuk sementara,,,JLPT N1
+言及,げんきゅう,genkyuu / menyinggung / menyebutkan,,,JLPT N1
+示唆,しさ,shisa / memberi isyarat / implikasi,,,JLPT N1
+容認,ようにん,younin / mengizinkan / menerima,,,JLPT N1
+断念,だんねん,dannen / mengurungkan niat,,,JLPT N1
+回避,かいひ,kaihi / menghindari,,,JLPT N1
+是非,ぜひ,zehi / benar-salah / urgensi,,,JLPT N1
+難航,なんこう,nankou / berjalan sulit,,,JLPT N1
+停滞,ていたい,teitai / stagnasi,,,JLPT N1
+崩壊,ほうかい,houkai / keruntuhan,,,JLPT N1
+打開,だかい,dakai / membuka jalan keluar,,,JLPT N1
+刷新,さっしん,sasshin / pembaruan total,,,JLPT N1
+妥当,だとう,datou / wajar / pantas,,,JLPT N1
+明白,めいはく,meihaku / jelas,,,JLPT N1
+不可欠,ふかけつ,fukaketsu / tidak tergantikan,,,JLPT N1
+過酷,かこく,kakoku / kejam / berat,,,JLPT N1
+漠然,ばくぜん,bakuzen / samar / tidak jelas,,,JLPT N1
+あえて,あえて,aete / dengan sengaja,,,JLPT N1
+とかく,とかく,tokaku / cenderung / sering,,,JLPT N1
+ひたすら,ひたすら,hitasura / terus-menerus,,,JLPT N1
+Selesai,,Selesai,,,JLPT N1
